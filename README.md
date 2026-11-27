@@ -8,7 +8,7 @@ At a URL with a percent-encoded character (`/caf%C3%A9`, `/a%20b`, `/a%2Fb`), `u
 
 ```sh
 npm install
-npm run export          # expo export -p web
+npm run export          # expo export -p web --clear
 npm run serve           # expo serve --port 8099, leave it running
 npm run check           # in a second terminal
 ```

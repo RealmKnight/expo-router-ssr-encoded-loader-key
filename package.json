@@ -21,7 +21,7 @@
   },
   "scripts": {
     "start": "expo start --web",
-    "export": "expo export -p web",
+    "export": "expo export -p web --clear",
     "serve": "expo serve --port 8099",
     "check": "node check.mjs"
   },
